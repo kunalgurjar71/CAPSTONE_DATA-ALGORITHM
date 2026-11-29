@@ -1,0 +1,2 @@
+matplotlib>=3.5
+Pillow>=9.0        # only for scripts_make_screenshots.py
